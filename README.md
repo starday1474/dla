@@ -1,2 +1,90 @@
-# dla
-임시
+# dla — Bocchi the Rock! AI Chat Ultra-Short Image Assets (258 JPGs)
+
+- **GitHub Pages (Shortest URL — 40~41 chars)**: `https://starday1474.github.io/dla/{코드}{넘버}.jpg` / `https://starday1474.github.io/dla/{장소코드}.jpg`
+- **jsDelivr CDN**: `https://cdn.jsdelivr.net/gh/starday1474/dla/{코드}{넘버}.jpg`
+
+## Character Codes (`a`~`y`, `0`~`9` + `{c,d,g,h,j,m[,p]}`)
+- `a`: `hitori` (c,d,g,h,j,m,p)
+- `b`: `nijika` (c,d,g,h,j,m)
+- `c`: `ryo` (c,d,g,h,j,m)
+- `d`: `kita` (c,d,g,h,j,m)
+- `e`: `seika` (c,d,g,h,j,m)
+- `f`: `pasan` (c,d,g,h,j,m)
+- `g`: `nene` (c,d,g,h,j,m)
+- `h`: `elena` (c,d,g,h,j,m)
+- `i`: `kikuri` (c,d,g,h,j,m)
+- `j`: `eliza` (c,d,g,h,j,m)
+- `k`: `shima` (c,d,g,h,j,m)
+- `l`: `yoyoko` (c,d,g,h,j,m)
+- `m`: `akubi` (c,d,g,h,j,m)
+- `n`: `fuko` (c,d,g,h,j,m)
+- `o`: `yuyu` (c,d,g,h,j,m)
+- `p`: `gin` (c,d,g,h,j,m)
+- `q`: `miyako` (c,d,g,h,j,m)
+- `r`: `yami` (c,d,g,h,j,m)
+- `s`: `ame` (c,d,g,h,j,m)
+- `t`: `warabi` (c,d,g,h,j,m)
+- `u`: `dj_radio` (c,d,g,h,j,m)
+- `v`: `hyoko` (c,d,g,h,j,m)
+- `w`: `michiru` (c,d,g,h,j,m)
+- `x`: `homura` (c,d,g,h,j,m)
+- `y`: `rina` (c,d,g,h,j,m)
+- `0`: `sasaki` (c,d,g,h,j,m)
+- `1`: `fan1` (c,d,g,h,j,m)
+- `2`: `fan2` (c,d,g,h,j,m)
+- `3`: `naoki` (c,d,g,h,j,m)
+- `4`: `michiyo` (c,d,g,h,j,m)
+- `5`: `futari` (c,d,g,h,j,m)
+- `6`: `kyoichi` (c,d,g,h,j,m)
+- `7`: `kyoka` (c,d,g,h,j,m)
+- `8`: `kuruyo` (c,d,g,h,j,m)
+- `9`: `minoru` (c,d,g,h,j,m)
+
+## Mob Codes (`m0`~`ma` + `c` fixed)
+- `m0` (`m0c.jpg`): `mob_audience`
+- `m1` (`m1c.jpg`): `mob_citizen`
+- `m2` (`m2c.jpg`): `mob_highschool`
+- `m3` (`m3c.jpg`): `mob_elementary`
+- `m4` (`m4c.jpg`): `mob_police`
+- `m5` (`m5c.jpg`): `mob_m_delinquent`
+- `m6` (`m6c.jpg`): `mob_m_common`
+- `m7` (`m7c.jpg`): `mob_m_middle`
+- `m8` (`m8c.jpg`): `mob_f_delinquent`
+- `m9` (`m9c.jpg`): `mob_f_common`
+- `ma` (`mac.jpg`): `mob_f_middle`
+
+## Location Codes (`z0`~`zx`, `10:3` `1280x384`)
+- `z0` (`z0.jpg`): `starry_hall`
+- `z1` (`z1.jpg`): `starry_backstage`
+- `z2` (`z2.jpg`): `folt`
+- `z3` (`z3.jpg`): `school_stage`
+- `z4` (`z4.jpg`): `studio`
+- `z5` (`z5.jpg`): `radio_booth`
+- `z6` (`z6.jpg`): `shimokita_street_day`
+- `z7` (`z7.jpg`): `shimokita_street`
+- `z8` (`z8.jpg`): `shimokita_street_night`
+- `z9` (`z9.jpg`): `park_day`
+- `za` (`za.jpg`): `park`
+- `zb` (`zb.jpg`): `park_night`
+- `zc` (`zc.jpg`): `train_station_day`
+- `zd` (`zd.jpg`): `train_station`
+- `ze` (`ze.jpg`): `train_station_night`
+- `zf` (`zf.jpg`): `school_shuka`
+- `zg` (`zg.jpg`): `school_shuka_sunset`
+- `zh` (`zh.jpg`): `school_shimokita`
+- `zi` (`zi.jpg`): `gotoh_house`
+- `zj` (`zj.jpg`): `gotoh_house_night`
+- `zk` (`zk.jpg`): `room_solo`
+- `zl` (`zl.jpg`): `room_solo_night`
+- `zm` (`zm.jpg`): `ijichi_home`
+- `zn` (`zn.jpg`): `yamada_mansion`
+- `zo` (`zo.jpg`): `home_family`
+- `zp` (`zp.jpg`): `enoshima`
+- `zq` (`zq.jpg`): `rock_fes`
+- `zr` (`zr.jpg`): `music_shop`
+- `zs` (`zs.jpg`): `stray_beat`
+- `zt` (`zt.jpg`): `cafe`
+- `zu` (`zu.jpg`): `maid_cafe`
+- `zv` (`zv.jpg`): `library`
+- `zw` (`zw.jpg`): `diner`
+- `zx` (`zx.jpg`): `onsen`
