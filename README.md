@@ -1,9 +1,9 @@
-# dla — Bocchi the Rock! AI Chat Ultra-Short Image Assets (258 JPGs)
+# dla — Bocchi the Rock! AI Chat Ultra-Short Image Assets (264 JPGs)
 
 - **GitHub Pages (Shortest URL — 40~41 chars)**: `https://starday1474.github.io/dla/{코드}{넘버}.jpg` / `https://starday1474.github.io/dla/{장소코드}.jpg`
 - **jsDelivr CDN**: `https://cdn.jsdelivr.net/gh/starday1474/dla/{코드}{넘버}.jpg`
 
-## Character Codes (`a`~`y`, `0`~`9` + `{c,d,g,h,j,m[,p]}`)
+## Character Codes (`a`~`y`, `0`~`9`, `t0` + `{c,d,g,h,j,m[,p]}`)
 - `a`: `hitori` (c,d,g,h,j,m,p)
 - `b`: `nijika` (c,d,g,h,j,m)
 - `c`: `ryo` (c,d,g,h,j,m)
@@ -28,6 +28,7 @@
 - `v`: `hyoko` (c,d,g,h,j,m)
 - `w`: `michiru` (c,d,g,h,j,m)
 - `x`: `homura` (c,d,g,h,j,m)
+- `t0`: `tama` (c,d,g,h,j,m)
 - `y`: `rina` (c,d,g,h,j,m)
 - `0`: `sasaki` (c,d,g,h,j,m)
 - `1`: `fan1` (c,d,g,h,j,m)
