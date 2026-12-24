@@ -1,4 +1,4 @@
-# dla — Bocchi the Rock! AI Chat Ultra-Short Image Assets (264 JPGs)
+# dla — Bocchi the Rock! AI Chat Ultra-Short Image Assets (265 JPGs)
 
 - **GitHub Pages (Shortest URL — 40~41 chars)**: `https://starday1474.github.io/dla/{코드}{넘버}.jpg` / `https://starday1474.github.io/dla/{장소코드}.jpg`
 - **jsDelivr CDN**: `https://cdn.jsdelivr.net/gh/starday1474/dla/{코드}{넘버}.jpg`
@@ -7,7 +7,7 @@
 - `a`: `hitori` (c,d,g,h,j,m,p)
 - `b`: `nijika` (c,d,g,h,j,m)
 - `c`: `ryo` (c,d,g,h,j,m)
-- `d`: `kita` (c,d,g,h,j,m)
+- `d`: `kita` (c,d,g,h,j,m,p)
 - `e`: `seika` (c,d,g,h,j,m)
 - `f`: `pasan` (c,d,g,h,j,m)
 - `g`: `nene` (c,d,g,h,j,m)
@@ -54,7 +54,7 @@
 - `m9` (`m9c.jpg`): `mob_f_common`
 - `ma` (`mac.jpg`): `mob_f_middle`
 
-## Location Codes (`z0`~`zx`, `10:3` `1280x384`)
+## Location Codes (`z0`~`zx`, `10:3` `1280x384` — v1.3 CloverWorks Canon Remake)
 - `z0` (`z0.jpg`): `starry_hall`
 - `z1` (`z1.jpg`): `starry_backstage`
 - `z2` (`z2.jpg`): `folt`
